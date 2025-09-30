@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Q&A API Test</title>
+</head>
+<body>
+    <h2>Ask a Question About a PDF</h2>
+    <form action="http://127.0.0.1:8000/ask" method="post" enctype="multipart/form-data">
+        <label for="file">Upload PDF:</label><br>
+        <input type="file" name="file" accept=".pdf" required><br><br>
+
+        <label for="question">Your Question:</label><br>
+        <input type="text" name="question" placeholder="e.g. What is the main topic?" required><br><br>
+
+        <button type="submit">Ask Gemini</button>
+    </form>
+</body>
+</html>
